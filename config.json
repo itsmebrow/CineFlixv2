@@ -1,1 +1,10 @@
 
+{
+  "apiBaseUrl": "https://moviebox.ke/",
+  "maintenance": false,
+  "maintenanceMessage": "সার্ভার আপগ্রেডের কাজ চলছে, কিছুক্ষণ পর আবার চেষ্টা করুন।",
+  "latestVersionCode": 1,
+  "forceUpdate": false,
+  "updateUrl": "https://github.com/itsmebrow",
+  "updateMessage": "CineFilx-এর নতুন ভার্সন রিলিজ হয়েছে! আরও ফাস্ট স্ট্রিমিংয়ের জন্য আপডেট করুন।"
+}
